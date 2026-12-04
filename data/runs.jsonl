@@ -213,3 +213,5 @@
 {"duration_seconds": 231.82, "error_reason": null, "fetch_success_rate": 0.9959266802443992, "n_429_responses": 0, "picks_count": 411, "regime_state": "Correction", "start_time": "2026-12-02T18:17:06+00:00", "status": "success"}
 {"duration_seconds": 249.0, "error_reason": null, "fetch_success_rate": 0.0010183299389002036, "n_429_responses": 0, "picks_count": 0, "regime_state": "Correction", "start_time": "2026-12-03T22:11:06+00:00", "status": "success"}
 {"duration_seconds": 253.16, "error_reason": null, "fetch_success_rate": 0.0010183299389002036, "n_429_responses": 0, "picks_count": 0, "regime_state": "Correction", "start_time": "2026-12-03T22:15:17+00:00", "status": "success"}
+{"duration_seconds": 346.02, "error_reason": null, "fetch_success_rate": 0.9959266802443992, "n_429_responses": 0, "picks_count": 353, "regime_state": "Correction", "start_time": "2026-12-04T11:43:13+00:00", "status": "success"}
+{"duration_seconds": 344.49, "error_reason": null, "fetch_success_rate": 0.9959266802443992, "n_429_responses": 0, "picks_count": 353, "regime_state": "Correction", "start_time": "2026-12-04T11:49:01+00:00", "status": "success"}
