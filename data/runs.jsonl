@@ -230,3 +230,5 @@
 {"duration_seconds": 317.64, "error_reason": null, "fetch_success_rate": 0.994908350305499, "n_429_responses": 0, "picks_count": 366, "regime_state": "Correction", "start_time": "2026-12-15T16:38:38+00:00", "status": "success"}
 {"duration_seconds": 312.66, "error_reason": null, "fetch_success_rate": 0.994908350305499, "n_429_responses": 0, "picks_count": 366, "regime_state": "Correction", "start_time": "2026-12-15T16:43:58+00:00", "status": "success"}
 {"duration_seconds": 0.0, "error_reason": "nightly pipeline step failed (see preceding logs)", "fetch_success_rate": 0.0, "n_429_responses": 0, "picks_count": null, "regime_state": null, "start_time": "2026-12-16T09:55:09Z", "status": "failed"}
+{"duration_seconds": 167.49, "error_reason": null, "fetch_success_rate": 0.9959266802443992, "n_429_responses": 0, "picks_count": 294, "regime_state": "Correction", "start_time": "2026-12-17T03:14:44+00:00", "status": "success"}
+{"duration_seconds": 166.69, "error_reason": null, "fetch_success_rate": 0.9959266802443992, "n_429_responses": 0, "picks_count": 294, "regime_state": "Correction", "start_time": "2026-12-17T03:17:33+00:00", "status": "success"}
